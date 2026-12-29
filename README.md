@@ -4,6 +4,8 @@
 
 插件包名：`dsh-plugin-solidworks`；DSH 工具名：`solidworks`。
 
+[GitHub 仓库](https://github.com/donkj/dsh-plugin-solidworks) · [v1.0.0 发布页](https://github.com/donkj/dsh-plugin-solidworks/releases/tag/v1.0.0)
+
 ![DSH 左侧栏 SolidWorks 制图工作台](docs/sidebar.webp)
 
 ## 左侧栏 SolidWorks 制图工作台
