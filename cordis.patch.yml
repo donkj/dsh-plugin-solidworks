@@ -1,0 +1,4 @@
+# DSH bundle layer: mount the SOLIDWORKS bridge plugin from the package root export.
+- insert:
+    - id: solidworks
+      name: dsh-plugin-solidworks

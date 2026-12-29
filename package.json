@@ -1,0 +1,58 @@
+{
+  "name": "dsh-plugin-solidworks",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness 插件：直接驱动本机 SOLIDWORKS 2025 建模并生成原生工程图、PNG/PDF。",
+  "type": "module",
+  "license": "MIT",
+  "main": "./lib/index.js",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/",
+    "client/",
+    "scripts/build-client.mjs",
+    "bridge/DshSolidWorksBridge.exe",
+    "bridge/SolidWorks.Interop.sldworks.dll",
+    "bridge/SolidWorks.Interop.swconst.dll",
+    "bridge/Program.cs",
+    "bridge/build.ps1",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "docs/",
+    "test/",
+    "examples/plugin_mounting_plate.sldprt",
+    "examples/plugin_mounting_plate.slddrw",
+    "examples/plugin_mounting_plate.png",
+    "examples/plugin_mounting_plate.pdf"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "engines": {
+    "node": ">=22.19",
+    "dsh": ">=0.4.0-rc.1"
+  },
+  "scripts": {
+    "build:client": "node ./scripts/build-client.mjs",
+    "test": "node ./test/smoke.mjs"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "solidworks",
+    "cad"
+  ]
+}
